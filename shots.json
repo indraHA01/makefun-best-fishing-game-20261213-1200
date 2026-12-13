@@ -1,0 +1,6 @@
+[
+  { "name": "1-title.png", "query": "?shot=title&seed=1" },
+  { "name": "2-fight.png", "query": "?shot=fight&seed=1" },
+  { "name": "3-catch.png", "query": "?shot=catch&seed=1" },
+  { "name": "4-market.png", "query": "?shot=shop&seed=1" }
+]
